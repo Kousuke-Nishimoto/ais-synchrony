@@ -1,0 +1,6 @@
+# Reference environment: Python 3.12.11.
+neuron==8.2.7
+numpy==2.3.3
+scipy==1.16.2
+matplotlib==3.10.6
+pandas==2.3.2

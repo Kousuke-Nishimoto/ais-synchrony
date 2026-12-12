@@ -1,0 +1,78 @@
+{
+  "source": "data/figure_05 (bundled AIS voltage recordings from archived simulations)",
+  "rasters": [
+    {
+      "file": "data/figure_05/trials/gap10_trial1.npz",
+      "sha256": "825fc3e88f275da8b44250fba00fa468ba8036684e666c0b3debdfe2e895bc82",
+      "gap_um": 10,
+      "trial": 1,
+      "seed": 16466922660742247066,
+      "recording_end_ms": 1100.0199999991446,
+      "included_window_ms": [
+        900,
+        1000
+      ]
+    },
+    {
+      "file": "data/figure_05/trials/gap30_trial1.npz",
+      "sha256": "aca480bea28ba029c305c66d12158426cd649107d4fa643241acfba2fd9af9fd",
+      "gap_um": 30,
+      "trial": 1,
+      "seed": 15575222301279073215,
+      "recording_end_ms": 1100.0199999991446,
+      "included_window_ms": [
+        900,
+        1000
+      ]
+    },
+    {
+      "file": "data/figure_05/trials/gap50_trial1.npz",
+      "sha256": "6ab42e88e94bc7d0db2afdee43d25df73caefcb08716f70ac13633ca1fc74da7",
+      "gap_um": 50,
+      "trial": 1,
+      "seed": 1272010769211545801,
+      "recording_end_ms": 1100.0199999991446,
+      "included_window_ms": [
+        900,
+        1000
+      ]
+    },
+    {
+      "file": "data/figure_05/trials/gap70_trial1.npz",
+      "sha256": "694060cf771f6dca93cfded9884a1f4d476e836c6e34a51b8b59c747c3d5c0a9",
+      "gap_um": 70,
+      "trial": 1,
+      "seed": 3034139291005086104,
+      "recording_end_ms": 1100.0199999991446,
+      "included_window_ms": [
+        900,
+        1000
+      ]
+    }
+  ],
+  "statistics_source": "AIS voltage traces from data/figure_05/trials/*.npz",
+  "statistics_window_ms": [
+    900,
+    1000
+  ],
+  "sttc_half_window_ms": 0.1,
+  "trial_count": 610,
+  "raw_trials_directory": "data/figure_05/trials",
+  "raw_trials_included": true,
+  "raw_trials_origin": "Archived simulation outputs used to generate Figure 5",
+  "raw_trials_checksums": "data/figure_05/trials.sha256",
+  "raw_trials_contents": "900-1000 ms AIS voltage excerpts, gap lengths, trial indices, random seeds, and original recording end times"
+  "recomputation_parameters": {
+    "synapse_tau1_ms": 0.5,
+    "synapse_tau2_ms": 2.9,
+    "terminal_cm_uF_per_cm2": 1.0,
+    "initial_voltage_mV": -70,
+    "neuron_version": "8.2.7"
+  },
+  "verification": {
+    "trial_count": 610,
+    "file_integrity_and_voltage_shapes_verified": true,
+    "all_seeds_match_generator": true,
+    "raster_trial_hashes_verified": true
+  }
+}

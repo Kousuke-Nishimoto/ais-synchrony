@@ -1,0 +1,6 @@
+__pycache__/
+outputs/
+.venv/
+
+# Bundle the scientific input data when committing/pushing this package.
+!/data/**/*.npz
