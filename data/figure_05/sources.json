@@ -61,7 +61,7 @@
   "raw_trials_included": true,
   "raw_trials_origin": "Archived simulation outputs used to generate Figure 5",
   "raw_trials_checksums": "data/figure_05/trials.sha256",
-  "raw_trials_contents": "900-1000 ms AIS voltage excerpts, gap lengths, trial indices, random seeds, and original recording end times"
+  "raw_trials_contents": "900-1000 ms AIS voltage excerpts, gap lengths, trial indices, random seeds, and original recording end times",
   "recomputation_parameters": {
     "synapse_tau1_ms": 0.5,
     "synapse_tau2_ms": 2.9,
